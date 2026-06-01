@@ -1,0 +1,8 @@
+2025-01-15 10:31:05 [INFO    ] bot.cli — === Trading Bot started ===
+2025-01-15 10:31:05 [DEBUG   ] bot.cli — Raw CLI args: {'api_key': '***', 'api_secret': '***', 'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'stop_price': None, 'tif': 'GTC', 'log_dir': 'logs'}
+2025-01-15 10:31:05 [INFO    ] bot.cli — Order request — symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000 stop=None
+2025-01-15 10:31:05 [DEBUG   ] bot.client — POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'timeInForce': 'GTC', 'timestamp': 1736937065812}
+2025-01-15 10:31:06 [DEBUG   ] bot.client — Response [200]: {"orderId":3784589,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Testnet-def456","price":"70000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1736937066204}
+2025-01-15 10:31:06 [INFO    ] bot.orders — LIMIT order response: {'orderId': 3784589, 'symbol': 'BTCUSDT', 'status': 'NEW', 'price': '70000', 'executedQty': '0'}
+2025-01-15 10:31:06 [INFO    ] bot.cli — Order placed successfully. orderId=3784589 status=NEW
+2025-01-15 10:31:06 [INFO    ] bot.cli — === Trading Bot finished ===
